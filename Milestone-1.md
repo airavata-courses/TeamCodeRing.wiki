@@ -63,7 +63,7 @@ Running Spark on EC2 1. Install Spark on your local. 2. For Spark, pre-install J
 
 ## Next steps: 
 1. Create an Amazon EC2 keypair. 
-2. Before using spark-ec2 script, set the environment variables: AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY to Amazon EC2 access key ID and secret access key. <<<<<<< HEAD 
+2. Before using spark-ec2 script, set the environment variables: AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY to Amazon EC2 access key ID and secret access key.
 3. Then run the below commands : cd to the spark folder, inside spark folder go to ec2 directory and then run below command. ./spark-ec2 --key-pair=[keypair] --identity-file=[key-file] -t m1.small --copy-aws-credentials --region=[ec2-region] --zone=[ec2-zone] launch [cluster-name] ** Please note above command should not be run again , this is one time activity. 
 4. Our spark cluster can be found at: http://ec2-52-25-140-32.us-west-2.compute.amazonaws.com:8080/
 
