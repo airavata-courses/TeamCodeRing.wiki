@@ -14,10 +14,10 @@ Here we have provided the details regarding the Milestone 3 and how to run and e
 
 This is a weather prediction application based on a micro-service architecture. There are 4 services:
 
-Anemometer - The API gateway , a Ruby on Rails application
-Rain Gauge - The Data Ingestor , a Python Flask application
-Weather Ballon - The Storm Predictor , a Spark application
-Satellite - The registry , a Node JS application (Under Construction)
+Anemometer - The API gateway , a Ruby on Rails application.
+Rain Gauge - The Data Ingestor , a Python Flask application.
+Weather Ballon - The Storm Predictor , a Spark application.
+Satellite - The registry , a Node JS application (Under Construction).
 
 ## Load Balancing : Nginx
 
