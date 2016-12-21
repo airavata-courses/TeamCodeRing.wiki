@@ -2,10 +2,10 @@
 
 ##Team Members
 
-Prashanth Kumar Murali (prmurali) \\
-Nethra C Sashikar (necsashi) \\
-Neha Bisht (nbisht7) \\
-Parth Patel (pp20) \\
+Prashanth Kumar Murali (prmurali) <br />
+Nethra C Sashikar (necsashi) <br />
+Neha Bisht (nbisht7) <br />
+Parth Patel (pp20) 
 
 ## OAuth
  Register to google OAuth 2 server as client, Authorization server provides client id and client secret key.
@@ -34,7 +34,7 @@ Parth Patel (pp20) \\
 1. Sign up with email id and you should be able to login with the signed up credentials.
 2. Sign up with google OAuth should allow you to login to the application (click on the button **Sign in with Google** for this purpose).
 
-Orchestrator and external access node:
+Orchestrator and external access node: <br />
 ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
 
