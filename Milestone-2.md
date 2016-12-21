@@ -35,7 +35,7 @@ Parth Patel (pp20)
    (OR)
 2. Sign up with google OAuth should allow you to login to the application (click on the button **Sign in with Google** for this purpose).
 
-Access teh application with the following URL <br />
+Access the application with following URL <br />
 ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
 
