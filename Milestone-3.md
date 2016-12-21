@@ -19,7 +19,7 @@ Rain Gauge - The Data Ingestor , a Python Flask application
 Weather Ballon - The Storm Predictor , a Spark application
 Satellite - The registry , a Node JS application (Under Construction)
 
-**Load Balancing : Nginix**
+**Load Balancing : Nginx**
 
 **Objective:**
 In continuation with the project, this milestone focuses on making the services fault tolerant such that if service breaks, the request will be passed to other replicated service on different instance on basis of load on the instances and upgrading a service will not give any downtime. Load balancing is done in such a way that request will be passed to the instance with less load. This ensures that the services will be more robust to the number of requests at any particular time.
