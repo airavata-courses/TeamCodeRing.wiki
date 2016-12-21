@@ -24,13 +24,15 @@ Satellite - The registry , a Node JS application (Under Construction).
 ## Objective:
 In continuation with the project, this milestone focuses on making the services fault tolerant such that if service breaks, the request will be passed to other replicated service on different instance on basis of load on the instances and upgrading a service will not give any downtime. Load balancing is done in such a way that request will be passed to the instance with less load. This ensures that the services will be more robust to the number of requests at any particular time.
 
-Steps to run micro-services in this milestone -
+## Containerization : This branch has the docker compose script with all the configurations necessary for our application. 
+Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269).
+
+##Steps to run micro-services in this milestone -
 
 Step 1:
 Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
-Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269).
 
 Step 2: 
 Sign up with email id and you should be able to login with the signed up credentials.
