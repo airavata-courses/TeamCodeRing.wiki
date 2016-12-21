@@ -31,7 +31,8 @@ Parth Patel (pp20)
 
 ### Step II
 
-1. Sign up with email id and you should be able to login with the signed up credentials.
+1. Sign up with email id and you should be able to login with the signed up credentials.<br />
+   (OR)
 2. Sign up with google OAuth should allow you to login to the application (click on the button **Sign in with Google** for this purpose).
 
 Orchestrator and external access node: <br />
