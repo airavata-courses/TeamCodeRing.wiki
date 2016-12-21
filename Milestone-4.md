@@ -29,7 +29,7 @@ Once the build is successful, docker service will be deployed in the EC2 instanc
 URL to check if the build was successful:
 http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
-The below call gets triggered by the data ingestor app.
+The below call gets triggered by the data ingestor app.This job submission is a single command which will run the clustering in mesos and put the result in redis.
 **Storm Clustering Algorithm running on Mesos cluster. **
  
 ./bin/spark-submit \
