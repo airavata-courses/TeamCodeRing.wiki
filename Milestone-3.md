@@ -24,7 +24,8 @@ Satellite - The registry , a Node JS application (Under Construction).
 ## Objective:
 In continuation with the project, this milestone focuses on making the services fault tolerant such that if service breaks, the request will be passed to other replicated service on different instance on basis of load on the instances and upgrading a service will not give any downtime. Load balancing is done in such a way that request will be passed to the instance with less load. This ensures that the services will be more robust to the number of requests at any particular time.
 
-## Containerization : This branch has the docker compose script with all the configurations necessary for our application. 
+## Containerization : 
+This branch has the docker compose script with all the configurations necessary for our application. 
 Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269).
 
 ##Steps to run micro-services in this milestone -
