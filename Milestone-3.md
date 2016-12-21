@@ -26,16 +26,15 @@ In continuation with the project, this milestone focuses on making the services 
 
 Steps to run micro-services in this milestone -
 
-Step 1:
-Please go to : https://github.com/airavata-courses/TeamCodeRing.
-Branch to be used for this milestone is : Dockerization
-Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269)
+Steps:
+Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
+Edit the TestMilestone2 file and it would trigger the Travis CI.
+Once the build is successful, docker service will be deployed in the EC2 instance.
+Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269).
 
-Then, please edit TestMilestone2 file and save it.
-This will trigger the TRAVIS CI and it will start deploying the service.
-
-Step 2: Once the build is successful, visit : http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com.
-This will confirm that the build was successful.
+Step 2: 
+Sign up with email id and you should be able to login with the signed up credentials.
+Sign up with google OAuth should allow you to login to the application.
 
 ## Capacity Test Results: Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 5 connections.​
 
