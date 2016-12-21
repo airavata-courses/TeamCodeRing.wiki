@@ -26,13 +26,16 @@ Parth Patel (pp20)
 ### Step I
 
 1. Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
-2. Edit the TestMilestone2 file and it would trigger the Travis CI.
+2. Edit and save the TestMilestone2 file and it would trigger the Travis CI.
 3. Once the build is successful, docker service will be deployed in the EC2 instance.
 
 ### Step II
 
 1. Sign up with email id and you should be able to login with the signed up credentials.
-2. Sign up with google OAuth should allow you to login to the application.
+2. Sign up with google OAuth should allow you to login to the application (click on the button **Sign in with Google** for this purpose).
+
+Orchestrator and external access node:
+ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
 
 
