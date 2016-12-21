@@ -39,7 +39,7 @@ http://noaa-nexrad-level2.s3.amazonaws.com/2010/02/11/KABR/KABR20100211_065128_V
  
  
 Orchestrator and external access node:
-ec2-35-163-4-3.us-west-2.compute.amazonaws.com
+ec2-35-166-177-93.us-west-2.compute.amazonaws.com
  
 Application node 1:
 ec2-35-161-229-183.us-west-2.compute.amazonaws.com
