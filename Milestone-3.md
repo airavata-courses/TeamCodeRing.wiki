@@ -34,6 +34,7 @@ Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCod
 Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
+Also, to test fault tolerance, you can shut down any one of the application nodes and the app would still be accessible in the given url.
 
 URL to check if the build was successful:
 http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com
@@ -42,11 +43,11 @@ http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 5 connections.​
 
 
-**Orchestrator and external access node: **
+**Orchestrator and external access node:**
 ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
-**Application node 1: **
+**Application node 1:**
 ec2-35-161-229-183.us-west-2.compute.amazonaws.com
 
-**Application node 2: **
+**Application node 2:**
 ec2-52-15-149-191.us-east-2.compute.amazonaws.com
