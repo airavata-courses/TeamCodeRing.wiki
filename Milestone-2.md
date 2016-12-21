@@ -21,6 +21,8 @@ Parth Patel (pp20)
 ## Containerization
   This branch has the docker compose script with all the configurations necessary for our application. (Hash Key:    https://github.com/airavata-courses/TeamCodeRing/commit/55f309c1db67e7816d3f75b17131204f81a1439a#diff-4e5e90c6228fd48698d074241c2ba760)
 
+## Steps to Run
+
 
 
  
