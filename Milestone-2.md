@@ -1,8 +1,18 @@
 #Team CodeRing - Milestone 2 OAuth, Containerization, Testing
 
+##Team Members
+
+Prashanth Kumar Murali (prmurali)
+Nethra C Sashikar (necsashi)
+Neha Bisht (nbisht7)
+Parth Patel (pp20)
+
 ## OAuth
-Branch name: OAuth 
-  This branch uses google oauth2 for authentication along with an option to sign up with email.
+ Register to google OAuth 2 server as client, Authorization server provides client id and client secret key.
+ This client Id is used to access the service for authorization.
+
+ Branch name: OAuth 
+ This branch uses google oauth2 for authentication along with an option to sign up with email.
 
 ## Load Tests
   We use Jmeter to run the load tests for our microservices.
