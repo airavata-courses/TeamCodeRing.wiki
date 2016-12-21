@@ -35,7 +35,7 @@ Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerizati
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
 
-URL to check the success the build is:
+URL to check if the build was successful:
 http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com
 
 ## Capacity Test Results: Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 5 connections.​
