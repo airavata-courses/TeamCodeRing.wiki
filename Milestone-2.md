@@ -2,10 +2,10 @@
 
 ##Team Members
 
-Prashanth Kumar Murali (prmurali)
-Nethra C Sashikar (necsashi)
-Neha Bisht (nbisht7)
-Parth Patel (pp20)
+Prashanth Kumar Murali (prmurali) \\
+Nethra C Sashikar (necsashi) \\
+Neha Bisht (nbisht7) \\
+Parth Patel (pp20) \\
 
 ## OAuth
  Register to google OAuth 2 server as client, Authorization server provides client id and client secret key.
