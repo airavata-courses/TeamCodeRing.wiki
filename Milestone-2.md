@@ -1,1 +1,1 @@
-#Team CodeRing
+#Team CodeRing - Milestone 2 OAuth, Containerization, Testing
