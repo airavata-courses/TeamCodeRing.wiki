@@ -29,7 +29,6 @@ Step 1:
 Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
-Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCodeRing/commit/f78e2b7be35b42ff224964ff00e0dbf3a4998269).
 
 Step 2: 
 Sign up with email id and you should be able to login with the signed up credentials.
