@@ -26,7 +26,7 @@ In continuation with the project, this milestone focuses on making the services 
 
 Steps to run micro-services in this milestone -
 
-Steps:
+Step 1:
 Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
