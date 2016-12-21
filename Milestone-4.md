@@ -19,10 +19,6 @@ Anemometer - The API gateway , a Ruby on Rails application. Rain Gauge - The Dat
 ## Objective:
 In continuation with the project, this milestone focuses on running the services on the Mesos cluster and returning the results back to the users. 
 
-## Load Balancing: Nginx
-## CI: Capistrano
-## CD: Travis-CI
-
 ## Steps to run :
 
 Step 1:
