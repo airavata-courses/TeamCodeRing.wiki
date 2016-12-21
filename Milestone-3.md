@@ -30,12 +30,12 @@ Load balancing with nginx (Hash Key: https://github.com/airavata-courses/TeamCod
 
 ##Steps to run micro-services in this milestone -
 
-Step 1:
+**Step 1:**
 Go to https://github.com/airavata-courses/TeamCodeRing and switch to Dockerization branch.
 Edit the TestMilestone2 file and it would trigger the Travis CI.
 Once the build is successful, docker service will be deployed in the EC2 instance.
 
-Step 2: 
+**Step 2: **
 Sign up with email id and you should be able to login with the signed up credentials.
 Sign up with google OAuth should allow you to login to the application.
 
