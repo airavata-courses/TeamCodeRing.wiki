@@ -37,8 +37,6 @@ This will trigger the TRAVIS CI and it will start deploying the service.
 Step 2: Once the build is successful, visit : http://ec2-35-163-4-3.us-west-2.compute.amazonaws.com.
 This will confirm that the build was successful.
 
-Step 3: Then we can use Google oauth for signing in.
-
 **Capacity Test Results:** Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 5 connections.​
 
 
