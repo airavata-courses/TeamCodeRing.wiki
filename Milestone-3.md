@@ -40,7 +40,7 @@ URL to check if the build was successful:
 http://ec2-35-166-177-93.us-west-2.compute.amazonaws.com
 
 ## Capacity Test Results: 
-Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 5 connections.​
+Our system can with stand upto 1032 connections, from 40 virtual users and with each user spawning 25 connections.​
 
 
 **Orchestrator and external access node:**
